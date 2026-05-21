@@ -1,0 +1,15 @@
+{
+  "outputPath": "C:\\Users\\zhuyy\\.openclaw\\workspace-study2\\02-输出成果\\07-浮式基础初步方案\\example_UHPC_floating_foundation.sldprt",
+  "length": 65,
+  "beam": 22,
+  "depth": 8,
+  "bottomThickness": 0.35,
+  "wallThickness": 0.45,
+  "bulkheadThickness": 0.22,
+  "doubleBottomHeight": 1.5,
+  "deckThickness": 0.25,
+  "reactorCabinLength": 25,
+  "reactorCabinBeam": 6,
+  "reactorCabinHeight": 6,
+  "cleanExisting": true
+}

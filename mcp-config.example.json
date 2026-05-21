@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\zhuyy\\.openclaw\\workspace-study2\\solidworks-mcp\\src\\index.js"
+      ]
+    }
+  }
+}

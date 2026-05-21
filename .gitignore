@@ -1,0 +1,7 @@
+node_modules/
+.solidworks-mcp-temp/
+*.log
+*.SLDPRT
+*.sldprt
+*.tmp
+Thumbs.db

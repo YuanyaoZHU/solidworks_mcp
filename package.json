@@ -1,0 +1,21 @@
+{
+  "name": "solidworks-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for driving SolidWorks through VBScript COM automation.",
+  "type": "module",
+  "bin": {
+    "solidworks-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node ./src/index.js",
+    "check": "node --check ./src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "zod": "^3.25.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
